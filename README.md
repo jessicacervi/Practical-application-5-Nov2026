@@ -3,9 +3,9 @@ This repository contains the code for the PA 5.1 assignment
 
 
 In this assignment we found:
-a) 
-b)
-c)
+1. a list
+2. b list
+3. c list
 
 Next steps and recc: blah blah blah
 
